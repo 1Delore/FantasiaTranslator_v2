@@ -1,0 +1,1 @@
+# FantasiaTranslator_v2
